@@ -1,0 +1,202 @@
+================================================================================
+ROYAL CHAI - COMING SOON LANDING PAGE
+SETUP & RUN INSTRUCTIONS
+================================================================================
+
+PREREQUISITES:
+--------------
+1. Node.js (version 16 or higher)
+   - Check if installed: node --version
+   - Download from: https://nodejs.org/
+
+2. npm (comes with Node.js)
+   - Check if installed: npm --version
+
+3. A code editor (VS Code, Sublime Text, etc.)
+
+
+STEP-BY-STEP SETUP:
+-------------------
+
+STEP 1: Navigate to Project Directory
+   Open terminal/command prompt and navigate to the project:
+   
+   cd /Users/rahul.kumar1/royal-chai-coming-soon
+   
+   (Or navigate to wherever you've placed the project folder)
+
+
+STEP 2: Install Dependencies
+   Run the following command to install all required packages:
+   
+   npm install
+   
+   This will install:
+   - React 18.2.0
+   - React DOM 18.2.0
+   - Vite 5.0.8
+   - And other development dependencies
+   
+   Wait for installation to complete (may take 1-2 minutes)
+
+
+STEP 3: Start Development Server
+   Run the following command:
+   
+   npm run dev
+   
+   You should see output like:
+   "VITE v5.0.8  ready in XXX ms
+    ➜  Local:   http://localhost:5173/"
+   
+   The server will automatically open in your browser, or manually visit:
+   http://localhost:5173
+
+
+STEP 4: View the Landing Page
+   - The page should load automatically in your default browser
+   - If not, copy the localhost URL from the terminal and paste in browser
+   - You should see the Royal Chai coming soon page with:
+     * Logo placeholder
+     * "Brew the Royal Tradition" tagline
+     * Brand description
+     * Email signup form
+     * Social media icons
+
+
+STEP 5: Make Changes (Optional)
+   - Edit files in the src/ folder
+   - Changes will automatically reload in the browser (Hot Module Replacement)
+   - No need to restart the server
+
+
+STEP 6: Stop the Development Server
+   - Press Ctrl + C (or Cmd + C on Mac) in the terminal
+   - The server will stop
+
+
+BUILDING FOR PRODUCTION:
+------------------------
+
+STEP 1: Create Production Build
+   Run the following command:
+   
+   npm run build
+   
+   This creates an optimized production build in the 'dist' folder
+
+
+STEP 2: Preview Production Build (Optional)
+   To preview the production build locally:
+   
+   npm run preview
+   
+   This starts a local server with the production build
+
+
+DEPLOYMENT OPTIONS:
+-------------------
+
+OPTION 1: Netlify (Easiest)
+   1. Build the project: npm run build
+   2. Go to https://app.netlify.com/drop
+   3. Drag and drop the 'dist' folder
+   4. Your site will be live in seconds!
+   5. Or connect your GitHub repo for automatic deployments
+
+
+OPTION 2: Vercel
+   1. Install Vercel CLI: npm i -g vercel
+   2. Run: vercel
+   3. Follow the prompts
+   4. Your site will be deployed
+
+
+OPTION 3: GitHub Pages
+   1. Install gh-pages: npm install --save-dev gh-pages
+   2. Add to package.json scripts:
+      "predeploy": "npm run build",
+      "deploy": "gh-pages -d dist"
+   3. Run: npm run deploy
+   4. Your site will be available at: https://[username].github.io/[repo-name]
+
+
+TROUBLESHOOTING:
+----------------
+
+Problem: "command not found: npm"
+Solution: Install Node.js from https://nodejs.org/
+
+Problem: "Port 5173 already in use"
+Solution: Vite will automatically try the next available port, or kill the process using port 5173
+
+Problem: "Module not found" errors
+Solution: Delete node_modules folder and package-lock.json, then run npm install again
+
+Problem: Page not loading
+Solution: 
+   - Check if the dev server is running
+   - Verify you're visiting the correct URL
+   - Check browser console for errors
+
+Problem: Styles not applying
+Solution: 
+   - Clear browser cache
+   - Restart the dev server
+   - Check if all CSS files are in src/ folder
+
+
+CUSTOMIZATION:
+--------------
+
+To add your logo:
+   1. Place logo file in public/ folder
+   2. See public/LOGO_INSTRUCTIONS.md for detailed steps
+
+To update social media links:
+   1. Open src/App.jsx
+   2. Find the social-icons section
+   3. Update href="#" with your actual social media URLs
+
+To change colors:
+   1. Open src/App.css
+   2. Search for color codes (#d4af37 for gold, #1a0f0a for dark brown, etc.)
+   3. Replace with your preferred colors
+
+
+PROJECT STRUCTURE:
+------------------
+royal-chai-coming-soon/
+├── src/
+│   ├── App.jsx          # Main React component
+│   ├── App.css          # Component styles
+│   ├── main.jsx         # React entry point
+│   └── index.css        # Global styles
+├── public/              # Static assets (logos, images)
+├── dist/                # Production build (created after npm run build)
+├── node_modules/        # Dependencies (created after npm install)
+├── index.html           # HTML template
+├── package.json         # Project dependencies and scripts
+├── vite.config.js       # Vite configuration
+└── README.md            # Project documentation
+
+
+AVAILABLE SCRIPTS:
+------------------
+npm run dev      - Start development server
+npm run build    - Build for production
+npm run preview  - Preview production build
+
+
+SUPPORT:
+--------
+For issues or questions, refer to:
+- README.md for project overview
+- public/LOGO_INSTRUCTIONS.md for logo setup
+- PROJECT_EXPLANATION.txt for detailed project explanation
+
+
+================================================================================
+Happy Coding! 🚀
+================================================================================
+
